@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduBoard - Student Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Using Font Awesome for icons, love their clean look! -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar for navigation, collapses on mobile -->
+    <nav class="sidebar">
+      <div class="sidebarHeader">
+        <h2>EduBoard</h2>
+      </div>
+      <ul>
+        <li><a href="#" aria-label="Dashboard"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+        <li><a href="#" aria-label="Subjects"><i class="fas fa-book"></i> Subjects</a></li>
+        <li><a href="#" aria-label="Attendance"><i class="fas fa-calendar-check"></i> Attendance</a></li>
+        <li><a href="#" aria-label="Profile"><i class="fas fa-user"></i> Profile</a></li>
+        <li><a href="#" aria-label="Settings"><i class="fas fa-cog"></i> Settings</a></li>
+      </ul>
+    </nav>
+
+    <!-- Main content area -->
+    <main class="mainContent">
+      <!-- Header with profile and toggle -->
+      <header class="header">
+        <div class="headerLeft">
+          <button class="menuToggle" aria-label="Toggle sidebar"><i class="fas fa-bars"></i></button>
+          <h1>Student Dashboard</h1>
+        </div>
+        <div class="headerRight">
+          <span class="notifications"><i class="fas fa-bell" aria-label="Notifications"></i></span>
+          <div class="profile">
+            <img src="https://via.placeholder.com/40" alt="Profile avatar for John Doe">
+            <span>John Doe</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Quick stats cards -->
+      <section class="overviewCards">
+        <div class="card">
+          <h3>GPA</h3>
+          <p>3.8</p>
+        </div>
+        <div class="card">
+          <h3>Attendance</h3>
+          <p>92%</p>
+        </div>
+        <div class="card">
+          <h3>Assignments Due</h3>
+          <p>3</p>
+        </div>
+        <div class="card">
+          <h3>Total Credits</h3>
+          <p>18</p>
+        </div>
+      </section>
+
+      <!-- Subject progress table -->
+      <section class="progressSection">
+        <h2>Subject Progress</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Subject</th>
+              <th>Progress</th>
+              <th>Grade</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Mathematics</td>
+              <td>
+                <div class="progressBar">
+                  <div class="progressFill" style="width: 85%;"></div>
+                </div>
+              </td>
+              <td>A</td>
+            </tr>
+            <tr>
+              <td>Physics</td>
+              <td>
+                <div class="progressBar">
+                  <div class="progressFill" style="width: 70%;"></div>
+                </div>
+              </td>
+              <td>B+</td>
+            </tr>
+            <tr>
+              <td>Computer Science</td>
+              <td>
+                <div class="progressBar">
+                  <div class="progressFill" style="width: 90%;"></div>
+                </div>
+              </td>
+              <td>A+</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Deadlines list -->
+      <section class="deadlines">
+        <h2>Upcoming Deadlines</h2>
+        <ul>
+          <li>
+            <span class="dateBadge">2025-08-10</span>
+            <span>Mathematics Assignment 1</span>
+          </li>
+          <li>
+            <span class="dateBadge">2025-08-12</span>
+            <span>Physics Lab Report</span>
+          </li>
+          <li>
+            <span class="dateBadge">2025-08-15</span>
+            <span>CS Project Proposal</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Student profile card -->
+      <section class="profileInfo">
+        <h2>Profile Information</h2>
+        <div class="profileCard">
+          <img src="https://via.placeholder.com/100" alt="John Doe's profile picture">
+          <div class="profileDetails">
+            <p><strong>Name:</strong> John Doe</p>
+            <p><strong>Roll No:</strong> 123456</p>
+            <p><strong>Email:</strong> john.doe@example.com</p>
+            <p><strong>College:</strong> XYZ University</p>
+            <p><strong>Department:</strong> Computer Science</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Quick JS to toggle sidebar on mobile -->
+  <script>
+    document.querySelector('.menuToggle').addEventListener('click', () => {
+      document.querySelector('.sidebar').classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
